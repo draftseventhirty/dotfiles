@@ -1,0 +1,50 @@
+/* Base window background (Nord0 Dark Slate) */
+window {
+  background-color: #2e3440;
+}
+
+/* Clock and Date labels (Nord4 Snow Storm) */
+#clock-label, #date-label {
+  color: #d8dee9;
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-weight: bold;
+}
+
+#clock-label {
+  font-size: 54px;
+  margin-bottom: 5px;
+}
+
+#date-label {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* The Password Input Box Container */
+#input-label {
+  color: #e5e9f0;
+  font-size: 14px;
+}
+
+/* The actual Entry Box */
+entry {
+  background-color: #3b4252; /* Nord1 slightly lighter slate */
+  color: #eceff4;            /* Nord6 brightest text */
+  border: 2px solid #4c566a; /* Nord3 muted border border */
+  border-radius: 6px;
+  padding: 10px 15px;
+  font-size: 16px;
+  box-shadow: none;
+}
+
+/* When typing / Focused */
+entry:focus {
+  border-color: #81a1c1;     /* Nord9 Frost Ice Blue active border */
+}
+
+/* Password error state */
+entry.error {
+  background-color: #bf616a; /* Nord11 Aurora Red */
+  color: #2e3440;
+  border-color: #bf616a;
+}

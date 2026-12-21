@@ -1,0 +1,65 @@
+/* Nord color palette */
+@define-color nord0 #2E3440;
+@define-color nord1 #3B4252;
+@define-color nord2 #434C5E;
+@define-color nord4 #D8DEE9;
+@define-color nord8 #88C0D0;
+@define-color nord11 #BF616A;
+@define-color nord14 #A3BE8C;
+
+* {
+  border-radius: 5px;
+  font-family: "JetBrains Mono Nerd Font Propo";
+  font-size: 13px;
+  min-height: 0;
+}
+
+window#waybar {
+    background: alpha(@nord0, 0.6); /* Replaces background and injects 80% opacity */
+    color: @nord4;
+    /* Remove the old opacity line entirely */
+}
+
+window#waybar {
+  min-height: 32px; /* Increase this value to make the bar taller */
+  font-size: 32px;  /* Increase this value to scale fonts and icons up */
+}
+
+
+#workspaces {
+  padding: 4px;
+}
+
+#workspaces button {
+  padding: 0 2px;
+  color: @nord4;
+  background: transparent;
+}
+
+#workspaces button.focused {
+  color: @nord0;
+  background: @nord8;
+}
+
+#clock,
+#pulseaudio,
+#network,
+#battery,
+#tray,
+#custom-bluetooth,
+#custom-logout, 
+#custom-notifs {
+  padding: 0 10px;
+  margin: 4px 4px;
+  background: @nord1;
+  border-radius: 6px;
+}
+
+#battery.warning {
+  color: @nord11;
+}
+
+#battery.charging {
+  color: @nord14;
+}
+

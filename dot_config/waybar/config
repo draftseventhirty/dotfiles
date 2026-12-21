@@ -1,0 +1,73 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "margin-top": 5,
+  "margin-left": 10,
+  "margin-right": 10,
+  "margin-bottom": 0,
+
+
+  // "modules-left": ["hyprland/workspaces"],
+  // "modules-center": ["hyprland/window"],
+  "modules-left": ["sway/workspaces"],
+  "modules-center": ["sway/window"],
+  "modules-right": ["tray", "pulseaudio", "custom/bluetooth", "network", "battery", "clock", "custom/notifs", "custom/logout"],
+
+  // "hyprland/workspaces": {
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true
+  },
+
+  // "hyprland/window": {
+  "sway/window": {  
+  // "format": "{}"   // <--- these is the default value  
+    "format": "<span font='9' rise='-4444'>{}</span>"  
+  },
+
+  "clock": {
+    "format": "  {:%H:%M}"
+  },
+
+  "pulseaudio": {
+    "format": "  {volume}%",
+    "format-muted": "  muted",
+    "on-click": "control -vm --size 720x480"
+  },
+
+  "custom/bluetooth": {
+    "exec": "~/.config/waybar/scripts/bluetooth.sh",
+    "interval": 2,
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": true,
+    "on-click": "control -bm --size 720x480"
+  },
+
+
+  "network": {
+    "format-wifi": "  {signalStrength}%",
+    "format-ethernet": "󰈀  wired",
+    "format-disconnected": "  offline",
+    "on-click": "control -wm --size 720x480"
+  },
+
+  "battery": {
+    "format": "{icon}  {capacity}%",
+    "format-icons": ["", "", "", "", ""],
+    "on-click": "control -Bm --size 720x480"
+  },
+
+  "custom/notifs": {
+    "format": "󰂜",
+    "on-click": "swaync-client -op"
+  },
+
+  "custom/logout": {
+    "format": "󰐥",
+    "on-click": "control -pm --size 720x480"
+  }
+
+}
+
