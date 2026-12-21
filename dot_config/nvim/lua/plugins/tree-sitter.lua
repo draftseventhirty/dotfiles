@@ -9,7 +9,7 @@ return {
     -- The new API configures treesitter directly via main module
     require("nvim-treesitter").setup({
       -- Add languages you want installed here
-      ensure_installed = { "lua", "vim", "vimdoc", "query", "javascript", "typescript", "python" },
+      ensure_installed = { "lua", "vim", "vimdoc", "query", "javascript", "typescript", "python", "go", "zig", "c" },
       sync_install = false,
       highlight = { enable = true },
       indent = { enable = true },
