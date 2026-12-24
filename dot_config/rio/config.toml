@@ -1,0 +1,51 @@
+# Top-level options MUST stay above any [section] headers
+confirm-before-quit = false
+padding-x = 10
+padding-y = [12, 12]
+
+[window]
+opacity = 0.75
+decorations = "Disabled"
+blur = false
+
+[navigation]
+mode = "Plain"
+
+[fonts]
+size = 10
+family = "JetBrainsMono Nerd Font"
+features = ["calt", "liga"]
+
+[cursor]
+shape = "block"
+blinking = false
+
+[colors]
+background = "#2E3440"
+foreground = "#D8DEE9"
+cursor = "#D8DEE9"
+
+# Selection
+selection-foreground = "#ECEFF4"
+selection-background = "#4C566A"
+
+# Normal colors (0-7)
+black = "#3B4252"
+red = "#BF616A"
+green = "#A3BE8C"
+yellow = "#EBCB8B"
+blue = "#81A1C1"
+magenta = "#B48EAD"
+cyan = "#88C0D0"
+white = "#E5E9F0"
+
+# Bright colors (8-15)
+light-black = "#4C566A"
+light-red = "#BF616A"
+light-green = "#A3BE8C"
+light-yellow = "#EBCB8B"
+light-blue = "#81A1C1"
+light-magenta = "#B48EAD"
+light-cyan = "#8FBCBB"
+light-white = "#ECEFF4"
+
