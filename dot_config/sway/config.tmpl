@@ -48,17 +48,17 @@ set $menu fuzzel
 output * bg ~/Sync/Phone/NordBackgrounds/pine.png fill
 
 exec swayidle -w \
-    timeout 300 'swaylock -f' \
+    timeout 300 'gtklock -d' \
     timeout 600 'swaymsg "output * power off"' \
     resume 'swaymsg "output * power on"' \
     timeout 1800 'systemctl suspend' \
-    before-sleep 'gtklock'
+    before-sleep 'gtklock -d'
 
 
 bindswitch --reload lid:on exec ~/.config/sway/scripts/lid-switch.sh
 bindswitch --reload lid:off exec ~/.config/sway/scripts/lid-switch.sh
 
-bindsym $mod+l exec gtklock
+bindsym $mod+l exec gtklock -d
 
 bindsym $mod+print exec grim && notify-send "screenshot captured"
 
