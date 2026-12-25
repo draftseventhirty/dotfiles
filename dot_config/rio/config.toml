@@ -1,6 +1,6 @@
 # Top-level options MUST stay above any [section] headers
 confirm-before-quit = false
-padding-x = 10
+padding-x = 18
 padding-y = [12, 12]
 
 [window]
