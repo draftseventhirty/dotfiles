@@ -1,6 +1,6 @@
 # Top-level options MUST stay above any [section] headers
 confirm-before-quit = false
-padding = [0]
+margin = [10]
 
 [window]
 opacity = 0.75
@@ -51,5 +51,5 @@ light-white = "#ECEFF4"
 [renderer]
 backend = "Webgpu"
 
-[panel]
-padding = [12, 10]
+# [panel]
+# margin = [4]
