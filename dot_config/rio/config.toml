@@ -1,7 +1,6 @@
 # Top-level options MUST stay above any [section] headers
 confirm-before-quit = false
-padding-x = 10
-padding-y = [12, 12]
+padding = [0]
 
 [window]
 opacity = 0.75
@@ -13,7 +12,7 @@ mode = "Plain"
 
 [fonts]
 size = 14
-family = "JetBrainsMono Nerd Font"
+family = "JetBrainsMono Nerd Font Propo"
 features = ["calt", "liga"]
 
 [cursor]
@@ -52,3 +51,5 @@ light-white = "#ECEFF4"
 [renderer]
 backend = "Webgpu"
 
+[panel]
+padding = [12, 10]
