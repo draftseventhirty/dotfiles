@@ -27,6 +27,7 @@ blur_radius 4
 
 exec autotiling
 exec swaync
+exec foot --server
 exec fcitx5
 
 corner_radius 5
@@ -42,7 +43,7 @@ set $left h
 set $down j
 set $up u
 set $right k
-set $term rio
+set $term footclient
 set $menu fuzzel
 
 output * bg ~/Sync/Phone/NordBackgrounds/pine.png fill
@@ -132,24 +133,13 @@ input type:touchpad {
     bindsym $mod+Shift+9 move container to workspace number 9
     bindsym $mod+Shift+0 move container to workspace number 10
 
-    bindsym $mod+b splith
-    bindsym $mod+v splitv
+    bindsym $mod+Shift+f fullscreen
 
-    bindsym $mod+s layout stacking
-    bindsym $mod+w layout tabbed
-    bindsym $mod+e layout toggle split
-
-    bindsym $mod+f fullscreen
-
-    bindsym $mod+Shift+f floating toggle
+    bindsym $mod+f floating toggle
 
     bindsym $mod+space focus mode_toggle
 
     bindsym $mod+a focus parent
-
-    bindsym $mod+Shift+minus move scratchpad
-
-    bindsym $mod+minus scratchpad show
 }
 
     bindsym --locked XF86AudioMicMute exec pactl set-source-mute \@DEFAULT_SOURCE@ toggle
