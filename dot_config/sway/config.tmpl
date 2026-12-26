@@ -35,7 +35,7 @@ gaps inner 10
 shadows enable
 shadows_on_csd enable
 
-shadow_blur_radius 50
+shadow_blur_radius 16
 
 set $mod Mod4
 set $left h
@@ -212,4 +212,22 @@ output HDMI-A-2 mode 1920x1080@60Hz pos 1920 0
 
 workspace 1 output DP-2
 {{- end }}
+
+for_window [window_type="dialog"] floating enable
+for_window [window_type="utility"] floating enable
+for_window [window_type="toolbar"] floating enable
+for_window [window_type="splash"] floating enable
+for_window [window_type="menu"] floating enable
+for_window [window_type="dropdown_menu"] floating enable
+for_window [window_type="popup_menu"] floating enable
+for_window [window_type="tooltip"] floating enable
+for_window [window_type="notification"] floating enable
+for_window [window_role="pop-up"] floating enable
+for_window [window_role="bubble"] floating enable
+for_window [window_role="task_dialog"] floating enable
+for_window [window_role="Preferences"] floating enable
+
+for_window [app_id="xdg-desktop-portal-gtk"] floating enable
+for_window [app_id="xdg-desktop-portal-kde"] floating enable
+for_window [title="(?:Open|Save|Select) (?:File|Folder|As)"] floating enable
 
