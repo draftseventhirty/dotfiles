@@ -16,8 +16,9 @@
   --notification-group-icon-size: 32px;
   --border: 1px solid var(--noti-border-color);
   --border-radius: 10px;
-  --notification-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3),
-    0 1px 3px 1px rgba(0, 0, 0, 0.7), 0 2px 6px 2px rgba(0, 0, 0, 0.3);
+  --notification-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.3), 0 1px 3px 1px rgba(0, 0, 0, 0.7),
+    0 2px 6px 2px rgba(0, 0, 0, 0.3);
   --font-size-body: 15px;
   --font-size-summary: 16px;
   /* Deprecated variables (because of their typos). Keeeping them around for backwards compatibility. */
@@ -27,16 +28,20 @@
   --group-collapse-transition: var(--group-collapse-tranistion);
 }
 
-notificationwindow, blankwindow {
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+}
+
+notificationwindow,
+blankwindow {
   background: transparent;
 }
 
 .control-center {
-    background-color: rgba(30, 30, 46, 0.75);
-    border: 2px solid rgb(136, 192, 208); /* Your custom 2px ice-blue border */
-    border-radius: 12px;
+  background-color: rgba(30, 30, 46, 0.75);
+  border: 2px solid rgb(136, 192, 208); /* Your custom 2px ice-blue border */
+  border-radius: 12px;
 }
-
 
 .close-button {
   /* The notification Close Button */
@@ -66,9 +71,9 @@ notificationwindow, blankwindow {
 }
 
 .notification-row {
-    /* Adjust the 8px to whatever gap size you prefer */
-    margin: 8px 0px;
-    background: none;
+  /* Adjust the 8px to whatever gap size you prefer */
+  margin: 8px 0px;
+  background: none;
 }
 
 .notification-row:focus {
@@ -100,7 +105,10 @@ notificationwindow, blankwindow {
   /* Critical Priority Notification */
 }
 
-.notification-row .notification-background .notification .notification-default-action {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action {
   /* The large action that also displays the notification summary and body */
   padding: 4px;
   margin: 0;
@@ -112,24 +120,39 @@ notificationwindow, blankwindow {
   border-radius: var(--border-radius);
 }
 
-.notification-row .notification-background .notification .notification-default-action:hover {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action:hover {
   -gtk-icon-filter: none;
   background: var(--noti-bg-hover);
 }
 
-.notification-row .notification-background .notification .notification-default-action:not(:only-child) {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action:not(:only-child) {
   /* When alternative actions are visible */
   border-bottom-left-radius: 0px;
   border-bottom-right-radius: 0px;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content {
   background: transparent;
   border-radius: var(--border-radius);
   padding: 0;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .image {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .image {
   /* Notification Primary Image */
   -gtk-icon-filter: none;
   -gtk-icon-size: var(--notification-icon-size);
@@ -138,7 +161,12 @@ notificationwindow, blankwindow {
   margin: 4px;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .app-icon {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .app-icon {
   /* Notification app icon (only visible when the primary image is set) */
   -gtk-icon-filter: none;
   -gtk-icon-size: var(--notification-app-icon-size);
@@ -146,12 +174,24 @@ notificationwindow, blankwindow {
   margin: 6px;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .text-box label {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .text-box
+  label {
   /* Fixes base GTK 4 CSS setting a filter of opacity 50% for some odd reason */
   filter: none;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .summary {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .text-box
+  .summary {
   /* Notification summary/title */
   font-size: var(--font-size-summary);
   font-weight: bold;
@@ -160,7 +200,13 @@ notificationwindow, blankwindow {
   text-shadow: none;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .time {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .text-box
+  .time {
   /* Notification time-ago */
   font-size: var(--font-size-summary);
   font-weight: bold;
@@ -170,7 +216,13 @@ notificationwindow, blankwindow {
   margin-right: 30px;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .body {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .text-box
+  .body {
   /* Notification body */
   font-size: var(--font-size-body);
   font-weight: normal;
@@ -179,24 +231,45 @@ notificationwindow, blankwindow {
   text-shadow: none;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content progressbar {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  progressbar {
   /* The optional notification progress bar */
   margin-top: 4px;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .body-image {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .body-image {
   /* The "extra" optional bottom notification image */
   margin-top: 4px;
   background-color: white;
   -gtk-icon-filter: none;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .inline-reply {
   /* The inline reply section */
   margin-top: 4px;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply .inline-reply-entry {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .inline-reply
+  .inline-reply-entry {
   background: var(--noti-bg-darker);
   color: var(--text-color);
   caret-color: var(--text-color);
@@ -204,7 +277,13 @@ notificationwindow, blankwindow {
   border-radius: var(--border-radius);
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply .inline-reply-button {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .inline-reply
+  .inline-reply-button {
   margin-left: 4px;
   background: rgba(var(--noti-bg), var(--noti-bg-alpha));
   border: var(--border);
@@ -212,18 +291,33 @@ notificationwindow, blankwindow {
   color: var(--text-color);
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply .inline-reply-button:disabled {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .inline-reply
+  .inline-reply-button:disabled {
   background: initial;
   color: var(--text-color-disabled);
   border: var(--border);
   border-color: transparent;
 }
 
-.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply .inline-reply-button:hover {
+.notification-row
+  .notification-background
+  .notification
+  .notification-default-action
+  .notification-content
+  .inline-reply
+  .inline-reply-button:hover {
   background: var(--noti-bg-hover);
 }
 
-.notification-row .notification-background .notification .notification-alt-actions {
+.notification-row
+  .notification-background
+  .notification
+  .notification-alt-actions {
   background: none;
   border-bottom-left-radius: var(--border-radius);
   border-bottom-right-radius: var(--border-radius);
@@ -236,7 +330,11 @@ notificationwindow, blankwindow {
   padding: 0;
 }
 
-.notification-row .notification-background .notification .notification-action > button {
+.notification-row
+  .notification-background
+  .notification
+  .notification-action
+  > button {
   border-radius: var(--border-radius);
   color: var(--text-color);
 }
@@ -267,7 +365,8 @@ notificationwindow, blankwindow {
   margin: 12px 20px;
 }
 
-.notification-group .notification-group-buttons, .notification-group .notification-group-headers {
+.notification-group .notification-group-buttons,
+.notification-group .notification-group-headers {
   margin: 0 16px;
   color: var(--text-color);
 }
@@ -306,12 +405,18 @@ notificationwindow, blankwindow {
   /* Set lower stacked notifications opacity to 0 */
 }
 
-.notification-group.collapsed .notification-row:not(:last-child) .notification-action,
-.notification-group.collapsed .notification-row:not(:last-child) .notification-default-action {
+.notification-group.collapsed
+  .notification-row:not(:last-child)
+  .notification-action,
+.notification-group.collapsed
+  .notification-row:not(:last-child)
+  .notification-default-action {
   opacity: 0;
 }
 
-.notification-group.collapsed:hover .notification-row:not(:only-child) .notification {
+.notification-group.collapsed:hover
+  .notification-row:not(:only-child)
+  .notification {
   background-color: var(--noti-bg-hover);
 }
 
@@ -341,7 +446,10 @@ notificationwindow, blankwindow {
   transition: var(--group-collapse-tranistion), var(--hover-tranistion);
 }
 
-.control-center .control-center-list .notification .notification-default-action:hover,
+.control-center
+  .control-center-list
+  .notification
+  .notification-default-action:hover,
 .control-center .control-center-list .notification .notification-action:hover {
   background-color: var(--noti-bg-hover);
 }
@@ -402,7 +510,7 @@ notificationwindow, blankwindow {
 :root {
   --mpris-album-art-overlay: rgba(0, 0, 0, 0.55);
   --mpris-button-hover: rgba(0, 0, 0, 0.5);
-  --mpris-album-art-icon-size: 96px;
+  --mpris-album-art-icon-size: 48px;
   --mpris-album-art-shadow: 0px 0px 10px rgba(0, 0, 0, 0.75);
 }
 
@@ -556,4 +664,85 @@ notificationwindow, blankwindow {
 .widget-inhibitors > button {
   margin-left: 8px;
   border-radius: var(--border-radius);
+}
+
+/* 1. Strip the outer container's double-box padding & background */
+.widget-mpris {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.widget-mpris > box {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 2. Kill the blurred album-art background layer completely */
+.mpris-background {
+  opacity: 0;
+  background: none;
+  background-image: none;
+}
+
+.mpris-overlay {
+  background: transparent;
+  padding: 0;
+}
+
+/* 3. Single clean Nord card (matching your wireframe) */
+.widget-mpris-player {
+  background-color: #3b4252;
+  background-image: none;
+  border: 1px solid #4c566a;
+  /* border-radius: 10px; */
+  /* padding: 12px; */
+  margin: 0;
+  box-shadow: none;
+}
+
+/* 4. Album art on the top-left */
+.widget-mpris-album-art {
+  border-radius: 6px;
+  border: 1px solid #4c566a;
+  box-shadow: none;
+  margin-right: 12px;
+}
+
+/* 5. Title & subtitle on the top-right */
+.widget-mpris-title {
+  font-weight: bold;
+  font-size: 14px;
+  color: #eceff4;
+}
+
+.widget-mpris-subtitle {
+  font-size: 12px;
+  color: #d8dee9;
+}
+
+/* 6. Clean, flat playback row across the bottom */
+.widget-mpris-player button {
+  background: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  border-radius: 6px;
+  color: #eceff4;
+  padding: 6px 10px;
+  margin-top: 8px;
+}
+
+.widget-mpris-player button:hover {
+  background-color: #434c5e;
+  color: #88c0d0;
+}
+
+.widget-mpris-player button:disabled {
+  color: #4c566a;
 }
