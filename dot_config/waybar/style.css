@@ -67,7 +67,12 @@ window#waybar {
 #custom-notifs {
   padding: 0 10px;
   margin: 4px 4px;
-  background: @nord1;
+  background: alpha(
+    @nord2,
+    0.3
+  ); /* Replaces background and injects 80% opacity */
+  color: @nord4;
+  /* Remove the old opacity line entirely */
   border-radius: 6px;
 }
 
