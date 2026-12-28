@@ -159,6 +159,9 @@ input type:touchpad {
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%- -n 1
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+ -n 1
 
+    bindsym $mod+Shift+n exec sh -c 'pkill -x wlsunset || wlsunset -T 4001 -t 4000'
+
+
 bar {
     swaybar_command waybar
 }
