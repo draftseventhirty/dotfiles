@@ -96,7 +96,7 @@
         },
         {
           "label": "",
-          "command": "gtklock -f"
+          "command": "gtklock -f -g Orchis-Dark-Nord"
         },
         {
           "label": "",
